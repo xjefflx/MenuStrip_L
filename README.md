@@ -1,6 +1,4 @@
-# MenuStrip_L
-
-# Práctica MenuStrip, ToolStrip y StatusStrip
+# MenuStrip_L -- Práctica MenuStrip, ToolStrip y StatusStrip
 
 Este es un proyecto de Windows Forms hecho en C# para practicar el uso de las barras `MenuStrip`, `ToolStrip` y `StatusStrip` en un formulario.
 
